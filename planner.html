@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Planner - Salone Taste and Travel</title>
+  <meta name="description" content="Plan your Sierra Leone trip. Save recipes and destinations, and convert USD, GBP, EUR to Leones with live Frankfurter rates.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="index.html">Salone <span>Taste &amp; Travel</span></a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">Menu</button>
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation"><a href="index.html" class="">Home</a><a href="destinations.html" class="">Destinations</a><a href="recipes.html" class="">Recipes</a><a href="planner.html" class="active">Planner</a></nav>
+  </div>
+</header>
+<main id="main" class="wrap">
+  <h1>My Trip Planner</h1>
+  <p>Items you add from Recipes and Destinations appear here. They are saved in your browser with localStorage, so they stay after you refresh.</p>
+  <div class="planner-layout">
+    <section aria-labelledby="plan-title">
+      <h2 id="plan-title">My Plan</h2>
+      <p id="plannerEmpty">Your plan is empty. Go to Recipes or Destinations and click Add to Planner.</p>
+      <ul class="planner-list" id="plannerList"></ul>
+      <button class="btn btn-secondary" id="clearPlanner">Clear All</button>
+    </section>
+    <section class="currency-box" aria-labelledby="currency-title">
+      <h2 id="currency-title">Currency Converter</h2>
+      <p id="rateInfo">Loading live rates from Frankfurter...</p>
+      <div class="controls">
+        <label for="amount">Amount:</label>
+        <input type="number" id="amount" value="50" min="1">
+        <label for="fromCurrency">From:</label>
+        <select id="fromCurrency"><option value="USD">USD - US Dollar</option><option value="GBP">GBP - British Pound</option><option value="EUR">EUR - Euro</option></select>
+      </div>
+      <button class="btn" id="convertBtn">Convert to Leones (SLE)</button>
+      <p id="convertResult" aria-live="polite" style="font-weight:800; margin-top:0.8rem;"></p>
+      <p><small>Rates are live. Converted amount is always in Sierra Leone Leones (SLE) - Sierra Leone Currency.</small></p>
+    </section>
+  </div>
+</main>
+<footer class="site-footer">
+  <p>Salone Taste and Travel • Augustine Musa Baimba • WDD 330 Final Project</p>
+  <p>Recipes: TheMealDB • Weather: Open-Meteo • Currency: Sierra Leone Leones (SLE) • <span id="year"></span></p>
+  <p><a href="index.html">Home</a> | <a href="destinations.html">Destinations</a> | <a href="recipes.html">Recipes</a> | <a href="planner.html">Planner</a></p>
+</footer>
+<script type="module" src="js/main.js"></script>
+<script type="module" src="js/planner.js"></script>
+</body>
+</html>

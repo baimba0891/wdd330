@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Destinations - Salone Taste and Travel</title>
+  <meta name="description" content="Explore Sierra Leone destinations with live weather from Open-Meteo. Freetown, Banana Islands, Bureh Beach, Tacugama, Tiwai Island, Bunce Island.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="index.html">Salone <span>Taste &amp; Travel</span></a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">Menu</button>
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation"><a href="index.html" class="">Home</a><a href="destinations.html" class="active">Destinations</a><a href="recipes.html" class="">Recipes</a><a href="planner.html" class="">Planner</a></nav>
+  </div>
+</header>
+<main id="main" class="wrap">
+  <h1>Destinations in Sierra Leone</h1>
+  <p>Filter by type. Weather is live from Open-Meteo API. Click Add to Planner to save a place for your trip.</p>
+  <div class="controls">
+    <label for="destFilter">Filter by type:</label>
+    <select id="destFilter">
+      <option value="All">All</option>
+      <option value="Beach">Beach</option>
+      <option value="Nature">Nature</option>
+      <option value="History">History</option>
+    </select>
+  </div>
+  <p id="destStatus" class="status" aria-live="polite">Loading destinations...</p>
+  <div class="grid" id="destinationGrid"></div>
+</main>
+<footer class="site-footer">
+  <p>Salone Taste and Travel • Augustine Musa Baimba • WDD 330 Final Project</p>
+  <p>Recipes: TheMealDB • Weather: Open-Meteo • Currency: Sierra Leone Leones (SLE) • <span id="year"></span></p>
+  <p><a href="index.html">Home</a> | <a href="destinations.html">Destinations</a> | <a href="recipes.html">Recipes</a> | <a href="planner.html">Planner</a></p>
+</footer>
+<script type="module" src="js/main.js"></script>
+<script type="module" src="js/destinations.js"></script>
+</body>
+</html>

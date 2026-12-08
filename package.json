@@ -1,0 +1,8 @@
+{
+  "name": "salone-taste-and-travel",
+  "version": "1.0.0",
+  "description": "WDD 330 Final Project - Salone Taste and Travel",
+  "type": "module",
+  "scripts": { "lint": "npx eslint js/*.js" },
+  "devDependencies": { "eslint": "^8.57.0" }
+}

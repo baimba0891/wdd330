@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recipes - Salone Taste and Travel</title>
+  <meta name="description" content="Browse recipes from TheMealDB. Filter by category, search by name, view details, and add to your trip planner.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="index.html">Salone <span>Taste &amp; Travel</span></a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">Menu</button>
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation"><a href="index.html" class="">Home</a><a href="destinations.html" class="">Destinations</a><a href="recipes.html" class="active">Recipes</a><a href="planner.html" class="">Planner</a></nav>
+  </div>
+</header>
+<main id="main" class="wrap">
+  <h1>Recipes</h1>
+  <p>Recipes come from TheMealDB API plus our own Sierra Leone dishes. Choose Sierra Leone to see plenty Salone food. Filter by category or search by name. Click View Recipe for details, then Add to Planner.</p>
+  <div class="controls">
+    <label for="category">Category:</label>
+    <select id="category">
+      <option value="Sierra Leone" selected>Sierra Leone - Salone Food</option>
+      <option value="Beef">Beef</option>
+      <option value="Chicken">Chicken</option>
+      <option value="Seafood">Seafood</option>
+      <option value="Vegetarian">Vegetarian</option>
+      <option value="Dessert">Dessert</option>
+    </select>
+    <label for="searchInput">Search:</label>
+    <input type="search" id="searchInput" placeholder="e.g. chicken, fish">
+    <button class="btn" id="searchBtn">Search</button>
+  </div>
+  <p id="recipeStatus" class="status" aria-live="polite">Loading recipes...</p>
+  <div class="grid" id="recipeGrid"></div>
+</main>
+<div class="modal-backdrop" id="recipeModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="btn btn-small" id="closeModal">Close</button>
+    <div id="modalContent"></div>
+  </div>
+</div>
+<footer class="site-footer">
+  <p>Salone Taste and Travel • Augustine Musa Baimba • WDD 330 Final Project</p>
+  <p>Recipes: TheMealDB • Weather: Open-Meteo • Currency: Sierra Leone Leones (SLE) • <span id="year"></span></p>
+  <p><a href="index.html">Home</a> | <a href="destinations.html">Destinations</a> | <a href="recipes.html">Recipes</a> | <a href="planner.html">Planner</a></p>
+</footer>
+<script type="module" src="js/main.js"></script>
+<script type="module" src="js/recipes.js"></script>
+</body>
+</html>
